@@ -1,0 +1,69 @@
+{
+  "schema": "eaco-capacity-lease-disclosure-v1",
+  "source_mode": "public_disclosure",
+  "case_id": "public-disclosure-A",
+  "as_of": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "A-contract",
+      "reported_at": "2026-11-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225684065.PDF"
+    },
+    {
+      "source_id": "A-cash-and-units",
+      "reported_at": "2026-12-02",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702233.PDF"
+    },
+    {
+      "source_id": "A-status",
+      "reported_at": "2026-12-06",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-06/1225710452.PDF"
+    }
+  ],
+  "terms": {
+    "term_months": 60,
+    "service_units": 32,
+    "unit": "server_set_month",
+    "service_fee_total_minor": 29856000000,
+    "currency": "CNY",
+    "tax_basis": "tax_inclusive",
+    "billing_cycle_months": 3,
+    "first_cycle_fee_minor": 1492800000,
+    "deposit_minor": 995200000,
+    "availability_target_bp": 9950,
+    "resale_right": "reported_permitted",
+    "provider_recall_right": "not_disclosed",
+    "source_id": "A-contract",
+    "unit_count_source_id": "A-cash-and-units"
+  },
+  "observations": [
+    {
+      "observation_id": "A-signed",
+      "fact": "signed",
+      "source_id": "A-contract",
+      "effective_date": null
+    },
+    {
+      "observation_id": "A-accepted",
+      "fact": "equipment_accepted",
+      "source_id": "A-contract",
+      "effective_date": null
+    },
+    {
+      "observation_id": "A-await",
+      "fact": "awaiting_commencement",
+      "source_id": "A-status",
+      "effective_date": null
+    }
+  ],
+  "cash_events": [
+    {
+      "cash_id": "A-receipt",
+      "direction": "receipt",
+      "amount_minor": 2000000000,
+      "allocation": "unallocated",
+      "source_id": "A-cash-and-units",
+      "effective_date": "2026-12-01"
+    }
+  ]
+}

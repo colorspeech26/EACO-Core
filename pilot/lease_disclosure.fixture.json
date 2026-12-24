@@ -1,0 +1,64 @@
+{
+  "schema": "eaco-capacity-lease-disclosure-v1",
+  "source_mode": "synthetic_fixture",
+  "case_id": "invented-lease",
+  "as_of": "2030-02-01",
+  "sources": [
+    {
+      "source_id": "invented-contract",
+      "reported_at": "2030-01-01",
+      "url": null
+    },
+    {
+      "source_id": "invented-status",
+      "reported_at": "2030-02-01",
+      "url": null
+    }
+  ],
+  "terms": {
+    "term_months": 8,
+    "service_units": 7,
+    "unit": "server_month",
+    "service_fee_total_minor": 602000,
+    "currency": "CNY",
+    "tax_basis": "tax_exclusive",
+    "billing_cycle_months": 2,
+    "first_cycle_fee_minor": 150500,
+    "deposit_minor": 20000,
+    "availability_target_bp": 9900,
+    "resale_right": "reported_permitted",
+    "provider_recall_right": "not_disclosed",
+    "source_id": "invented-contract",
+    "unit_count_source_id": "invented-contract"
+  },
+  "observations": [
+    {
+      "observation_id": "signed",
+      "fact": "signed",
+      "source_id": "invented-contract",
+      "effective_date": null
+    },
+    {
+      "observation_id": "accepted",
+      "fact": "equipment_accepted",
+      "source_id": "invented-status",
+      "effective_date": null
+    },
+    {
+      "observation_id": "await",
+      "fact": "awaiting_commencement",
+      "source_id": "invented-status",
+      "effective_date": null
+    }
+  ],
+  "cash_events": [
+    {
+      "cash_id": "receipt",
+      "direction": "receipt",
+      "amount_minor": 120000,
+      "allocation": "unallocated",
+      "source_id": "invented-status",
+      "effective_date": null
+    }
+  ]
+}

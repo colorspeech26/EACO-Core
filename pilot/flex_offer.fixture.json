@@ -1,0 +1,196 @@
+{
+  "contract": {
+    "source_mode": "synthetic_fixture",
+    "currency": "CNY",
+    "rule_id": "苏发改规发〔2026〕1号",
+    "mode": "direct",
+    "contract_id": "a",
+    "event_id": "e",
+    "meter_boundary_id": "m",
+    "asset_config_id": "x",
+    "authority_baseline_id": "baseline",
+    "award_agreement_id": "award",
+    "independent_joint_envelope_id": "env",
+    "inventory_id": "inventory",
+    "commitment_ledger_id": "ledger",
+    "cost_basis_evidence_id": "costbasis",
+    "independent_review_id": "review",
+    "observed_at_s": 1784004600,
+    "start_s": 1784005200,
+    "end_s": 1784007000,
+    "recovery_end_s": 1784008800,
+    "interval_s": 900,
+    "declared_kw": "100",
+    "actual_awarded_cny_per_kwh": "3",
+    "minimum_incremental_contribution_cny": "0",
+    "is_first_2026_declaration": true,
+    "joint_meter_reduction_upper_limit_kw": [
+      "160",
+      "160"
+    ],
+    "joint_rebound_max_extra_kw": [
+      "35",
+      "35"
+    ],
+    "approved_physical_resource_ids": [
+      "a",
+      "b"
+    ],
+    "current_contract_and_award_verified": true,
+    "approved_baseline_verified": true,
+    "independent_joint_safety_verified": true,
+    "complete_inventory_verified": true,
+    "complete_commitment_ledger_verified": true,
+    "nonoverlap_and_additivity_verified": true,
+    "cost_components_mutually_exclusive_verified": true,
+    "no_deliberate_baseline_raising": true,
+    "customer_primary_priority_verified": true
+  },
+  "groups": [
+    {
+      "group_id": "g1",
+      "physical_resource_ids": [
+        "a"
+      ],
+      "meter_boundary_id": "m",
+      "asset_config_id": "x",
+      "options": [
+        {
+          "option_id": "cheap",
+          "source_mode": "synthetic_fixture",
+          "profile_evidence_id": "p",
+          "deadline_evidence_id": "d",
+          "cost_evidence_id": "c",
+          "recovery_evidence_id": "r",
+          "meter_response_evidence_id": "meter",
+          "certified_at_s": 1784004590,
+          "valid_through_s": 1784008800,
+          "meter_reduction_lower_kw": [
+            "80",
+            "20"
+          ],
+          "meter_reduction_upper_kw": [
+            "80",
+            "20"
+          ],
+          "rebound_extra_upper_kw": [
+            "10",
+            "10"
+          ],
+          "incremental_electricity_bill_upper_cny": "20",
+          "customer_contribution_loss_upper_cny": "0",
+          "other_variable_and_execution_cost_upper_cny": "0",
+          "same_accepted_work_and_deadline_verified": true,
+          "independent_cooling_electrical_safety_verified": true,
+          "meter_response_and_recovery_bound_verified": true,
+          "cost_upper_verified": true,
+          "action_budget_verified": true
+        },
+        {
+          "option_id": "smooth",
+          "source_mode": "synthetic_fixture",
+          "profile_evidence_id": "p",
+          "deadline_evidence_id": "d",
+          "cost_evidence_id": "c",
+          "recovery_evidence_id": "r",
+          "meter_response_evidence_id": "meter",
+          "certified_at_s": 1784004590,
+          "valid_through_s": 1784008800,
+          "meter_reduction_lower_kw": [
+            "60",
+            "60"
+          ],
+          "meter_reduction_upper_kw": [
+            "60",
+            "60"
+          ],
+          "rebound_extra_upper_kw": [
+            "15",
+            "15"
+          ],
+          "incremental_electricity_bill_upper_cny": "25",
+          "customer_contribution_loss_upper_cny": "0",
+          "other_variable_and_execution_cost_upper_cny": "0",
+          "same_accepted_work_and_deadline_verified": true,
+          "independent_cooling_electrical_safety_verified": true,
+          "meter_response_and_recovery_bound_verified": true,
+          "cost_upper_verified": true,
+          "action_budget_verified": true
+        }
+      ]
+    },
+    {
+      "group_id": "g2",
+      "physical_resource_ids": [
+        "b"
+      ],
+      "meter_boundary_id": "m",
+      "asset_config_id": "x",
+      "options": [
+        {
+          "option_id": "complement",
+          "source_mode": "synthetic_fixture",
+          "profile_evidence_id": "p",
+          "deadline_evidence_id": "d",
+          "cost_evidence_id": "c",
+          "recovery_evidence_id": "r",
+          "meter_response_evidence_id": "meter",
+          "certified_at_s": 1784004590,
+          "valid_through_s": 1784008800,
+          "meter_reduction_lower_kw": [
+            "20",
+            "80"
+          ],
+          "meter_reduction_upper_kw": [
+            "20",
+            "80"
+          ],
+          "rebound_extra_upper_kw": [
+            "15",
+            "15"
+          ],
+          "incremental_electricity_bill_upper_cny": "30",
+          "customer_contribution_loss_upper_cny": "0",
+          "other_variable_and_execution_cost_upper_cny": "0",
+          "same_accepted_work_and_deadline_verified": true,
+          "independent_cooling_electrical_safety_verified": true,
+          "meter_response_and_recovery_bound_verified": true,
+          "cost_upper_verified": true,
+          "action_budget_verified": true
+        },
+        {
+          "option_id": "big",
+          "source_mode": "synthetic_fixture",
+          "profile_evidence_id": "p",
+          "deadline_evidence_id": "d",
+          "cost_evidence_id": "c",
+          "recovery_evidence_id": "r",
+          "meter_response_evidence_id": "meter",
+          "certified_at_s": 1784004590,
+          "valid_through_s": 1784008800,
+          "meter_reduction_lower_kw": [
+            "90",
+            "90"
+          ],
+          "meter_reduction_upper_kw": [
+            "90",
+            "90"
+          ],
+          "rebound_extra_upper_kw": [
+            "25",
+            "25"
+          ],
+          "incremental_electricity_bill_upper_cny": "60",
+          "customer_contribution_loss_upper_cny": "0",
+          "other_variable_and_execution_cost_upper_cny": "0",
+          "same_accepted_work_and_deadline_verified": true,
+          "independent_cooling_electrical_safety_verified": true,
+          "meter_response_and_recovery_bound_verified": true,
+          "cost_upper_verified": true,
+          "action_budget_verified": true
+        }
+      ]
+    }
+  ],
+  "commitments": []
+}

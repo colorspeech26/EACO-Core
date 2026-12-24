@@ -1,0 +1,54 @@
+{
+  "investment": {
+    "status": "conditional_reference_plan_only",
+    "commercial_verified": false
+  },
+  "economics": {
+    "status": "conditional_planning_only",
+    "commercial_verified": false
+  },
+  "inference_capacity": {
+    "status": "discrete_plan_found",
+    "commercial_verified": false
+  },
+  "exclusive_capacity": {
+    "status": "conditional_capacity_screen_only",
+    "commercial_verified": false
+  },
+  "asset_entitlement": {
+    "status": "conditional_rights_and_inventory_screen_only",
+    "commercial_verified": false
+  },
+  "standby": {
+    "status": "conditional_single_standby_lease_review_only",
+    "commercial_verified": false
+  },
+  "orders": {
+    "status": "conditional_multiclass_screen_only",
+    "commercial_verified": false
+  },
+  "compute_grid": {
+    "status": "conditional_joint_plan_only",
+    "commercial_verified": false
+  },
+  "fit_ruled_out": {
+    "status": "conditionally_ruled_out_by_optimistic_ceiling",
+    "commercial_verified": false
+  },
+  "fit_not_ruled_out": {
+    "status": "not_ruled_out_not_verified",
+    "commercial_verified": false
+  },
+  "reconcile": {
+    "status": "detailed_ledger_reconciled_offline_review_only",
+    "commercial_verified": false
+  },
+  "public_lease_A": {
+    "status": "non_field_evidence_preflight_only",
+    "commercial_verified": false
+  },
+  "public_lease_B": {
+    "status": "non_field_evidence_preflight_only",
+    "commercial_verified": false
+  }
+}

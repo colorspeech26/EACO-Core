@@ -1,0 +1,210 @@
+{
+  "contract": {
+    "schema": "eaco-fixed-asset-commercial-fit-ceiling-v1",
+    "source_mode": "synthetic_fixture",
+    "site_id": "demo-site",
+    "asset_config_id": "demo-assets",
+    "inventory_id": "demo-inventory",
+    "capacity_reservation_epoch_id": "demo-epoch",
+    "meter_boundary_id": "demo-meter",
+    "legal_operating_entity_id": "demo-legal",
+    "currency": "CNY",
+    "accounting_basis": "tax_exclusive",
+    "reference_start_s": 0,
+    "reference_end_s": 60,
+    "observed_at_s": 120,
+    "trial_start_s": 200,
+    "trial_end_s": 260,
+    "minimum_net_increment_minor": 5000,
+    "actual_reference_total_cost_minor": 100000,
+    "complete_actual_reference_cost_scope_verified": true,
+    "same_fixed_asset_and_primary_work_quality_sla_no_erosion_verified": true,
+    "complete_future_counterfactual_baseline_cost_upper_envelope_verified": true,
+    "all_incremental_receipt_entitlements_and_group_caps_cover_every_allowed_candidate_verified": true,
+    "capacity_partitions_pairwise_disjoint_and_complete_verified": true,
+    "no_cross_ledger_credit_or_revenue_double_count_verified": true,
+    "all_candidate_mandatory_cost_lowers_apply_for_entire_trial_verified": true,
+    "no_unmodeled_incremental_positive_receipt_verified": true,
+    "reference_cost_scope_evidence_id": "demo-reference_cost_scope_evidence_id",
+    "same_asset_primary_service_evidence_id": "demo-same_asset_primary_service_evidence_id",
+    "future_counterfactual_cost_envelope_evidence_id": "demo-future_counterfactual_cost_envelope_evidence_id",
+    "incremental_entitlement_completeness_evidence_id": "demo-incremental_entitlement_completeness_evidence_id",
+    "capacity_partition_evidence_id": "demo-capacity_partition_evidence_id",
+    "no_cross_ledger_double_count_evidence_id": "demo-no_cross_ledger_double_count_evidence_id",
+    "mandatory_cost_scope_evidence_id": "demo-mandatory_cost_scope_evidence_id",
+    "minimum_net_target_evidence_id": "demo-minimum_net_target_evidence_id",
+    "reference_statements": [
+      {
+        "statement_id": "demo-electricity-invoice",
+        "account_id": "demo-utility",
+        "statement_evidence_id": "demo-actual-invoice",
+        "legal_operating_entity_id": "demo-legal",
+        "currency": "CNY",
+        "accounting_basis": "tax_exclusive",
+        "reference_start_s": 0,
+        "reference_end_s": 60,
+        "issued_at_s": 100,
+        "actual_net_cost_minor": 100000,
+        "actual_complete_statement_and_scope_independently_verified": true
+      }
+    ]
+  },
+  "receipt_groups": [
+    {
+      "group_id": "g-shared",
+      "mode": "mutually_exclusive_all_or_nothing",
+      "exclusive_capacity_slot_ids": [
+        "slot-A"
+      ],
+      "joint_receipt_upper_minor": 4500,
+      "group_coverage_and_bound_evidence_id": "g1-doc",
+      "group_includes_all_entitlements_and_joint_upper_valid_for_every_combination_verified": true,
+      "at_most_one_positive_receipt_possible_verified": true
+    },
+    {
+      "group_id": "g-separate",
+      "mode": "joint_upper",
+      "exclusive_capacity_slot_ids": [
+        "slot-B",
+        "slot-C"
+      ],
+      "joint_receipt_upper_minor": 800,
+      "group_coverage_and_bound_evidence_id": "g2-doc",
+      "group_includes_all_entitlements_and_joint_upper_valid_for_every_combination_verified": true
+    }
+  ],
+  "rows": {
+    "baseline": [
+      {
+        "source_record_id": "cost-source-fixed",
+        "economic_component_id": "cost-component-fixed",
+        "statement_id": "demo-electricity-invoice",
+        "line_id": "fixed",
+        "actual_line_evidence_id": "actual-cost-line-fixed",
+        "bound_evidence_id": "removal-bound-fixed",
+        "actual_reference_cost_minor": 80000,
+        "future_counterfactual_cost_upper_minor": 82000,
+        "removable_cost_upper_minor": 0,
+        "actual_line_value_and_no_double_count_independently_verified": true,
+        "future_same_scope_baseline_upper_and_removal_upper_independently_verified": true
+      },
+      {
+        "source_record_id": "cost-source-variable",
+        "economic_component_id": "cost-component-variable",
+        "statement_id": "demo-electricity-invoice",
+        "line_id": "variable",
+        "actual_line_evidence_id": "actual-cost-line-variable",
+        "bound_evidence_id": "removal-bound-variable",
+        "actual_reference_cost_minor": 22000,
+        "future_counterfactual_cost_upper_minor": 27000,
+        "removable_cost_upper_minor": 800,
+        "actual_line_value_and_no_double_count_independently_verified": true,
+        "future_same_scope_baseline_upper_and_removal_upper_independently_verified": true
+      },
+      {
+        "source_record_id": "cost-source-prior-credit",
+        "economic_component_id": "cost-component-prior-credit",
+        "statement_id": "demo-electricity-invoice",
+        "line_id": "prior-credit",
+        "actual_line_evidence_id": "actual-cost-line-prior-credit",
+        "bound_evidence_id": "removal-bound-prior-credit",
+        "actual_reference_cost_minor": -2000,
+        "future_counterfactual_cost_upper_minor": -1700,
+        "removable_cost_upper_minor": 0,
+        "actual_line_value_and_no_double_count_independently_verified": true,
+        "future_same_scope_baseline_upper_and_removal_upper_independently_verified": true
+      }
+    ],
+    "receipts": [
+      {
+        "source_record_id": "receipt-source-optional-order",
+        "economic_component_id": "receipt-component-optional-order",
+        "group_id": "g-shared",
+        "entitlement_id": "optional-order",
+        "receipt_kind": "customer_additional_accepted_work",
+        "incremental_gross_receipt_upper_minor": 4000,
+        "capacity_slot_ids": [
+          "slot-A"
+        ],
+        "contract_entitlement_evidence_id": "entitlement-doc-optional-order",
+        "capacity_and_amount_bound_evidence_id": "bound-doc-optional-order",
+        "actual_contract_rights_not_unaccepted_quote_verified": true,
+        "incremental_only_no_existing_receipt_or_reclassification_verified": true,
+        "verified_amount_upper_for_same_quality_deadline_and_capacity_scope": true,
+        "service_quality_contract_id": "demo-quality",
+        "work_unit": "demo-accepted-compute-unit",
+        "additional_accepted_work_upper_micro_units": 1000,
+        "contract_upper_price_minor_numerator_per_micro_unit": 4000,
+        "contract_upper_price_denominator": 1000,
+        "price_upper_includes_all_applicable_fee_and_rounding_effects_verified": true
+      },
+      {
+        "source_record_id": "receipt-source-optional-response",
+        "economic_component_id": "receipt-component-optional-response",
+        "group_id": "g-shared",
+        "entitlement_id": "optional-response",
+        "receipt_kind": "grid_flex_incremental_payment",
+        "incremental_gross_receipt_upper_minor": 3500,
+        "capacity_slot_ids": [
+          "slot-A"
+        ],
+        "contract_entitlement_evidence_id": "entitlement-doc-optional-response",
+        "capacity_and_amount_bound_evidence_id": "bound-doc-optional-response",
+        "actual_contract_rights_not_unaccepted_quote_verified": true,
+        "incremental_only_no_existing_receipt_or_reclassification_verified": true,
+        "verified_amount_upper_for_same_quality_deadline_and_capacity_scope": true,
+        "actual_program_entitlement_scope_id": "demo-authority-program",
+        "authority_program_eligibility_and_maximum_payment_scope_verified": true
+      },
+      {
+        "source_record_id": "receipt-source-separate-order",
+        "economic_component_id": "receipt-component-separate-order",
+        "group_id": "g-separate",
+        "entitlement_id": "separate-order",
+        "receipt_kind": "customer_additional_accepted_work",
+        "incremental_gross_receipt_upper_minor": 1000,
+        "capacity_slot_ids": [
+          "slot-B"
+        ],
+        "contract_entitlement_evidence_id": "entitlement-doc-separate-order",
+        "capacity_and_amount_bound_evidence_id": "bound-doc-separate-order",
+        "actual_contract_rights_not_unaccepted_quote_verified": true,
+        "incremental_only_no_existing_receipt_or_reclassification_verified": true,
+        "verified_amount_upper_for_same_quality_deadline_and_capacity_scope": true,
+        "service_quality_contract_id": "demo-quality",
+        "work_unit": "demo-accepted-compute-unit",
+        "additional_accepted_work_upper_micro_units": 1000,
+        "contract_upper_price_minor_numerator_per_micro_unit": 1000,
+        "contract_upper_price_denominator": 1000,
+        "price_upper_includes_all_applicable_fee_and_rounding_effects_verified": true
+      },
+      {
+        "source_record_id": "receipt-source-separate-response",
+        "economic_component_id": "receipt-component-separate-response",
+        "group_id": "g-separate",
+        "entitlement_id": "separate-response",
+        "receipt_kind": "grid_flex_incremental_payment",
+        "incremental_gross_receipt_upper_minor": 1000,
+        "capacity_slot_ids": [
+          "slot-C"
+        ],
+        "contract_entitlement_evidence_id": "entitlement-doc-separate-response",
+        "capacity_and_amount_bound_evidence_id": "bound-doc-separate-response",
+        "actual_contract_rights_not_unaccepted_quote_verified": true,
+        "incremental_only_no_existing_receipt_or_reclassification_verified": true,
+        "verified_amount_upper_for_same_quality_deadline_and_capacity_scope": true,
+        "actual_program_entitlement_scope_id": "demo-authority-program",
+        "authority_program_eligibility_and_maximum_payment_scope_verified": true
+      }
+    ],
+    "mandatory": [
+      {
+        "source_record_id": "mandatory-source",
+        "economic_component_id": "mandatory-implementation",
+        "unavoidable_cost_lower_evidence_id": "mandatory-doc",
+        "minimum_incremental_cost_minor": 2000,
+        "unavoidable_for_every_covered_trial_candidate_verified": true
+      }
+    ]
+  }
+}

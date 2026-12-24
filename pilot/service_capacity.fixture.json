@@ -1,0 +1,54 @@
+{
+  "profiles": [
+    {
+      "service_class": "a",
+      "profile_id": "a_low",
+      "hardware_id": "hw",
+      "work_unit": "req",
+      "capacity_lower_per_s": 30,
+      "component_or_facility_w_upper": 2500,
+      "evidence_id": "fixture-1",
+      "latency_quality_gate": true,
+      "power_scope": "component_measured"
+    },
+    {
+      "service_class": "a",
+      "profile_id": "a_high",
+      "hardware_id": "hw",
+      "work_unit": "req",
+      "capacity_lower_per_s": 50,
+      "component_or_facility_w_upper": 3200,
+      "evidence_id": "fixture-2",
+      "latency_quality_gate": true,
+      "power_scope": "component_measured"
+    },
+    {
+      "service_class": "b",
+      "profile_id": "b_low",
+      "hardware_id": "hw",
+      "work_unit": "req",
+      "capacity_lower_per_s": 20,
+      "component_or_facility_w_upper": 2000,
+      "evidence_id": "fixture-3",
+      "latency_quality_gate": true,
+      "power_scope": "component_measured"
+    }
+  ],
+  "demands": {
+    "a": {
+      "work_unit": "req",
+      "required_per_s": 80
+    },
+    "b": {
+      "work_unit": "req",
+      "required_per_s": 20
+    }
+  },
+  "planning": {
+    "nodes": 4,
+    "idle_w": 400,
+    "limit_w": 9000,
+    "hardware_id": "hw",
+    "power_scope": "component_measured"
+  }
+}

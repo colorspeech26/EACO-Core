@@ -1,0 +1,146 @@
+{
+  "schema": "eaco-planning-economics-v1",
+  "source_mode": "synthetic_fixture",
+  "case_id": "synthetic-contradiction-demo",
+  "capacity": {
+    "rack_count": 11,
+    "planned_it_w": 19000,
+    "source_id": "invented-total-capacity"
+  },
+  "tariff": {
+    "declared_unit": "rack_month",
+    "rate_minor_per_unit_month": 13700,
+    "currency": "CNY",
+    "tax_basis": "tax_excluded",
+    "source_id": "invented-rate"
+  },
+  "periods": [
+    {
+      "period_id": 1,
+      "stage": "construction",
+      "months": 6,
+      "utilization_bp": 5000,
+      "utilization_step_bp": 1,
+      "utilization_kind": "displayed_load_rate_unspecified",
+      "reported_revenue_minor": 780900,
+      "amount_step_minor": 1,
+      "reported_power_cost_minor": 0,
+      "forecast_energy_kwh": null,
+      "forecast_energy_price_minor_per_kwh": null,
+      "source_id": "invented-period-1"
+    },
+    {
+      "period_id": 2,
+      "stage": "operation",
+      "months": 6,
+      "utilization_bp": 7500,
+      "utilization_step_bp": 1,
+      "utilization_kind": "displayed_load_rate_unspecified",
+      "reported_revenue_minor": 1171350,
+      "amount_step_minor": 1,
+      "reported_power_cost_minor": 0,
+      "forecast_energy_kwh": null,
+      "forecast_energy_price_minor_per_kwh": null,
+      "source_id": "invented-period-2"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "synthetic-table-a",
+      "source_id": "invented-a",
+      "period_amounts": [
+        {
+          "period_id": 1,
+          "amount_minor": 780900,
+          "amount_step_minor": 1
+        },
+        {
+          "period_id": 2,
+          "amount_minor": 1171350,
+          "amount_step_minor": 1
+        }
+      ],
+      "displayed_total_minor": 1952250,
+      "total_step_minor": 1
+    },
+    {
+      "table_id": "synthetic-table-b",
+      "source_id": "invented-b",
+      "period_amounts": [
+        {
+          "period_id": 1,
+          "amount_minor": 780900,
+          "amount_step_minor": 1
+        },
+        {
+          "period_id": 2,
+          "amount_minor": 1171350,
+          "amount_step_minor": 1
+        }
+      ],
+      "displayed_total_minor": 1171350,
+      "total_step_minor": 1
+    }
+  ],
+  "electricity": {
+    "payer": "unknown",
+    "cost_scope": "same_planning_entity",
+    "source_id": null
+  },
+  "component": {
+    "component_id": "synthetic-demo-01",
+    "other_racks": 4,
+    "other_it_w": 4000,
+    "source_id": "invented-scope"
+  },
+  "investment_plan": {
+    "schema": "eaco-investment-reference-v1",
+    "source_mode": "synthetic_fixture",
+    "case_id": "synthetic-demo-01",
+    "classes": [
+      {
+        "class_id": "alpha",
+        "count": 3,
+        "accelerators_per_server": 2,
+        "reference_w": 400,
+        "height_u": 2,
+        "source_id": "invented-alpha"
+      },
+      {
+        "class_id": "beta",
+        "count": 5,
+        "accelerators_per_server": 3,
+        "reference_w": 600,
+        "height_u": 3,
+        "source_id": "invented-beta"
+      }
+    ],
+    "rack": {
+      "max_racks": 7,
+      "capacity_w": 1700,
+      "reserve_w": 100,
+      "usable_u": 12,
+      "groups": [
+        [
+          "alpha",
+          "beta"
+        ]
+      ]
+    },
+    "network": {
+      "topology": "distinct_tor_leaf_spine",
+      "planes": 2,
+      "leaf_count_per_plane": [
+        2,
+        3
+      ],
+      "leaf_ports_per_switch": 5,
+      "reserved_uplink_ports": 1,
+      "links_per_rack_per_plane": 1
+    },
+    "site_it": {
+      "limit_w": 15000,
+      "other_nonrack_budget_w": 100
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "eaco-capacity-lease-disclosure-v1",
+  "source_mode": "public_disclosure",
+  "case_id": "public-disclosure-B",
+  "as_of": "2026-01-31",
+  "sources": [
+    {
+      "source_id": "B-announcement",
+      "reported_at": "2026-01-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958046.PDF"
+    }
+  ],
+  "terms": {
+    "term_months": 12,
+    "service_units": 50,
+    "unit": "server_month",
+    "service_fee_total_minor": 216000000,
+    "currency": "CNY",
+    "tax_basis": "unknown",
+    "billing_cycle_months": null,
+    "first_cycle_fee_minor": null,
+    "deposit_minor": null,
+    "availability_target_bp": null,
+    "resale_right": "not_disclosed",
+    "provider_recall_right": "reported_permitted",
+    "source_id": "B-announcement",
+    "unit_count_source_id": "B-announcement"
+  },
+  "observations": [
+    {
+      "observation_id": "B-signed",
+      "fact": "signed",
+      "source_id": "B-announcement",
+      "effective_date": "2025-01-23"
+    },
+    {
+      "observation_id": "B-active",
+      "fact": "service_active_reported",
+      "source_id": "B-announcement",
+      "effective_date": null
+    },
+    {
+      "observation_id": "B-ended",
+      "fact": "terminated",
+      "source_id": "B-announcement",
+      "effective_date": "2025-04-30"
+    },
+    {
+      "observation_id": "B-return",
+      "fact": "equipment_returned",
+      "source_id": "B-announcement",
+      "effective_date": null
+    }
+  ],
+  "cash_events": [
+    {
+      "cash_id": "B-receipt",
+      "direction": "receipt",
+      "amount_minor": 72000000,
+      "allocation": "service_unspecified_period",
+      "source_id": "B-announcement",
+      "effective_date": null
+    },
+    {
+      "cash_id": "B-refund",
+      "direction": "refund",
+      "amount_minor": 15440000,
+      "allocation": "service_unspecified_period",
+      "source_id": "B-announcement",
+      "effective_date": null
+    }
+  ]
+}

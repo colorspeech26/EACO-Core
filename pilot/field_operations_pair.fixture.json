@@ -1,0 +1,192 @@
+{
+  "contract": {
+    "currency": "CNY",
+    "accounting_basis": "tax_exclusive",
+    "period_seconds": 120,
+    "meter_interval_s": 60,
+    "site_max_kw": 180,
+    "optional_rejection_allowed": true,
+    "primary_p99_s": 30,
+    "primary_max_wait_s": 60,
+    "optional_p99_s": 30,
+    "optional_max_wait_s": 60,
+    "meter_boundary_id": "fixture-meter_boundary_id",
+    "asset_config_id": "fixture-asset_config_id",
+    "service_contract_id": "fixture-service_contract_id",
+    "electricity_contract_id": "fixture-electricity_contract_id",
+    "accounting_contract_id": "fixture-accounting_contract_id",
+    "independent_review_id": "fixture-independent_review_id"
+  },
+  "baseline": {
+    "meter_boundary_id": "fixture-meter_boundary_id",
+    "asset_config_id": "fixture-asset_config_id",
+    "service_contract_id": "fixture-service_contract_id",
+    "electricity_contract_id": "fixture-electricity_contract_id",
+    "accounting_contract_id": "fixture-accounting_contract_id",
+    "currency": "CNY",
+    "accounting_basis": "tax_exclusive",
+    "period_start_s": 0,
+    "period_end_s": 120,
+    "complete_billing_period": true,
+    "source_mode": "synthetic_fixture",
+    "evidence": {
+      "meter_export_id": "fixture-meter_export_id",
+      "calibration_id": "fixture-calibration_id",
+      "safety_audit_id": "fixture-safety_audit_id",
+      "job_acceptance_ledger_id": "fixture-job_acceptance_ledger_id",
+      "customer_invoice_id": "fixture-customer_invoice_id",
+      "power_invoice_id": "fixture-power_invoice_id",
+      "operating_cost_ledger_id": "fixture-operating_cost_ledger_id"
+    },
+    "meter_intervals": [
+      {
+        "timestamp_s": 0,
+        "facility_kwh": 2,
+        "it_kwh": 1.5,
+        "calibration_valid": true,
+        "independent_safety_valid": true,
+        "actuator_limits_valid": true,
+        "electrical_transient_gate_valid": true
+      },
+      {
+        "timestamp_s": 60,
+        "facility_kwh": 2,
+        "it_kwh": 1.5,
+        "calibration_valid": true,
+        "independent_safety_valid": true,
+        "actuator_limits_valid": true,
+        "electrical_transient_gate_valid": true
+      }
+    ],
+    "costs": {
+      "electricity_invoice_net": "5.00",
+      "other_variable_operating_cost": "1.00",
+      "customer_credit_penalty": "0",
+      "customer_gross_invoice_control_total": "10.00"
+    },
+    "jobs": [
+      {
+        "job_id": "a",
+        "service_class": "primary",
+        "quality_contract_id": "q1",
+        "input_lineage_id": "x1",
+        "work_unit": "verified_sequences",
+        "offered_work_units": "100",
+        "submit_offset_s": 0,
+        "deadline_offset_s": 100,
+        "state": "accepted",
+        "accepted_work_units": "100",
+        "recognized_gross_invoice": "10.00",
+        "quality_verified": true,
+        "customer_acceptance_id": "test-primary",
+        "customer_invoice_line_id": "test-primary-line",
+        "start_offset_s": 5,
+        "finish_offset_s": 90
+      },
+      {
+        "job_id": "b",
+        "service_class": "optional",
+        "quality_contract_id": "q1",
+        "input_lineage_id": "x2",
+        "work_unit": "verified_sequences",
+        "offered_work_units": "100",
+        "submit_offset_s": 0,
+        "deadline_offset_s": 100,
+        "state": "rejected",
+        "accepted_work_units": "0",
+        "recognized_gross_invoice": "0",
+        "quality_verified": false,
+        "customer_acceptance_id": "test-primary",
+        "customer_invoice_line_id": "test-primary-line",
+        "start_offset_s": 5,
+        "finish_offset_s": 90
+      }
+    ]
+  },
+  "candidate": {
+    "meter_boundary_id": "fixture-meter_boundary_id",
+    "asset_config_id": "fixture-asset_config_id",
+    "service_contract_id": "fixture-service_contract_id",
+    "electricity_contract_id": "fixture-electricity_contract_id",
+    "accounting_contract_id": "fixture-accounting_contract_id",
+    "currency": "CNY",
+    "accounting_basis": "tax_exclusive",
+    "period_start_s": 0,
+    "period_end_s": 120,
+    "complete_billing_period": true,
+    "source_mode": "synthetic_fixture",
+    "evidence": {
+      "meter_export_id": "fixture-meter_export_id",
+      "calibration_id": "fixture-calibration_id",
+      "safety_audit_id": "fixture-safety_audit_id",
+      "job_acceptance_ledger_id": "fixture-job_acceptance_ledger_id",
+      "customer_invoice_id": "fixture-customer_invoice_id",
+      "power_invoice_id": "fixture-power_invoice_id",
+      "operating_cost_ledger_id": "fixture-operating_cost_ledger_id"
+    },
+    "meter_intervals": [
+      {
+        "timestamp_s": 0,
+        "facility_kwh": 2,
+        "it_kwh": 1.5,
+        "calibration_valid": true,
+        "independent_safety_valid": true,
+        "actuator_limits_valid": true,
+        "electrical_transient_gate_valid": true
+      },
+      {
+        "timestamp_s": 60,
+        "facility_kwh": 2,
+        "it_kwh": 1.5,
+        "calibration_valid": true,
+        "independent_safety_valid": true,
+        "actuator_limits_valid": true,
+        "electrical_transient_gate_valid": true
+      }
+    ],
+    "costs": {
+      "electricity_invoice_net": "6.00",
+      "other_variable_operating_cost": "1.00",
+      "customer_credit_penalty": "0",
+      "customer_gross_invoice_control_total": "14.50"
+    },
+    "jobs": [
+      {
+        "job_id": "a",
+        "service_class": "primary",
+        "quality_contract_id": "q1",
+        "input_lineage_id": "x1",
+        "work_unit": "verified_sequences",
+        "offered_work_units": "100",
+        "submit_offset_s": 0,
+        "deadline_offset_s": 100,
+        "state": "accepted",
+        "accepted_work_units": "100",
+        "recognized_gross_invoice": "10.00",
+        "quality_verified": true,
+        "customer_acceptance_id": "test-primary",
+        "customer_invoice_line_id": "test-primary-line",
+        "start_offset_s": 5,
+        "finish_offset_s": 90
+      },
+      {
+        "job_id": "b",
+        "service_class": "optional",
+        "quality_contract_id": "q1",
+        "input_lineage_id": "x2",
+        "work_unit": "verified_sequences",
+        "offered_work_units": "100",
+        "submit_offset_s": 0,
+        "deadline_offset_s": 100,
+        "state": "accepted",
+        "accepted_work_units": "100",
+        "recognized_gross_invoice": "4.50",
+        "quality_verified": true,
+        "customer_acceptance_id": "test-offer",
+        "customer_invoice_line_id": "test-offer-line",
+        "start_offset_s": 5,
+        "finish_offset_s": 90
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "edition": "v0.20-core-bilingual-ui",
+  "files_before_manifest": 102,
+  "new_core_module_verified_from_full_v020": true,
+  "text_only": true,
+  "field_or_private_data_included": false,
+  "fixture_scope": "invented fixtures; two separately attributed public corporate disclosures",
+  "commercial_verified": false,
+  "paired_language_documents": 7,
+  "paired_dashboards": 2,
+  "common_backend": true,
+  "regression_tests_passed": 220,
+  "local_http_conformance_checked": true,
+  "javascript_parse_checked": true
+}
